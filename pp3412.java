@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class pp26 {
+public class pp3412 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -10,10 +10,11 @@ public class pp26 {
         System.out.print("Enter second number: ");
         int number2 = sc.nextInt();
 
-        int quotient = number1 / number2;
-        int remainder = number1 % number2;
+        System.out.print("Enter third number: ");
+        int number3 = sc.nextInt();
 
-        System.out.println("The Quotient is " + quotient + " and Remainder is " + remainder 
-                           + " of two numbers " + number1 + " and " + number2);
+        boolean small = (number1 < number2 && number1 < number3);
+
+        System.out.println("Is the first number the smallest? " + small);
     }
 }
